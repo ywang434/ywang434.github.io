@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How much can a data center predict before a task starts, and what improves when runtime signals become available?">
+<title>Data Center Task Failure Prediction · Yu-Tang Wang</title>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/editorial.css">
+<link rel="stylesheet" href="/assets/portfolio.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="research-page supplemental-page theme-data">
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+  <aside class="rail" aria-label="Portfolio context"><span>Project</span><span class="rail-rule"></span><span>Yu-Tang Wang</span></aside>
+  <div class="sheet-content">
+    <header class="topbar">
+      <a class="wordmark" href="/">Yu-Tang Wang</a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="/#publications">Publications</a><a href="/#work">Projects</a><a href="/leadership/">My Story</a></nav>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">Portfolio index <span class="menu-icon" aria-hidden="true"></span></button>
+    </header>
+    <main id="main" class="case-main">
+      <section class="project-cover">
+        <div><a class="inline-link" href="/#work">All projects</a><p class="eyebrow">Data science · Classification</p><h1>Data Center Task Failure Prediction</h1><p class="project-deck">How much can a data center predict before a task starts, and what improves when runtime signals become available?</p><p class="project-description">I used roughly 406,000 data center task records to compare how well models predict failures using scheduling and resource information available before execution versus signals collected during execution.</p><div class="project-actions"><a class="paper-button primary" href="#evidence">Explore the model comparison</a></div></div>
+        <figure class="evidence-print"><img src="/assets/random-forest-matrix.webp" alt="Confusion matrix for Random Forest using a time split and runtime features"><figcaption>Random Forest confusion matrix with runtime features</figcaption></figure>
+      </section>
+      <section class="project-story" id="contribution">
+        <h2>My <em>contribution</em></h2>
+        <div><p>I prepared and explored approximately 406,000 task records, engineered features, and ran classification experiments with a chronological train/test split. I compared scheduling and resource-request data available at task start with CPU and memory signals collected during execution.</p>
+ <p>I also used FP-Growth to identify combinations of resource conditions associated with failure.</p></div>
+      </section>
+      <section class="project-evidence" id="evidence">
+        <h2>Model comparison</h2>
+        <div class="case-switch" data-switch><div class="case-controls" role="group" aria-label="Random Forest feature availability"><button type="button" data-view="0" aria-controls="view-0" aria-pressed="true">Before execution</button><button type="button" data-view="1" aria-controls="view-1" aria-pressed="false">With runtime signals</button></div><div data-view-panel="0" id="view-0"><dl class="project-metrics"><div><dt>ROC-AUC</dt><dd>0.75</dd></div><div><dt>Precision</dt><dd>0.42</dd></div><div><dt>Recall</dt><dd>0.81</dd></div></dl></div><div data-view-panel="1" id="view-1" hidden><dl class="project-metrics"><div><dt>ROC-AUC</dt><dd>0.92</dd></div><div><dt>Precision</dt><dd>0.86</dd></div><div><dt>Recall</dt><dd>0.60</dd></div></dl></div></div>
+      </section>
+      <section class="project-outcome" id="outcome">
+        <div class="outcome-sheet"><h2>Reading the trade-off</h2><p>With runtime features, Random Forest had higher AUC and precision, and lower recall at the reported threshold. CPU load combined with poor resource availability was strongly associated with failure. Only task-start features were available for alerts before execution.</p></div>
+      </section>
+      <div class="project-pager"><a class="inline-link" href="/#work">All projects</a><a class="inline-link" href="/leadership/">Continue to My Story</a></div>
+    </main>
+    <footer class="footer"><a href="/">Yu-Tang Wang</a><a href="/#work">All projects</a></footer>
+  </div>
+</div>
+<dialog class="menu" id="site-menu" aria-labelledby="menu-title">
+  <div class="menu-heading"><h2 id="menu-title">Portfolio index</h2><form method="dialog"><button aria-label="Close menu" autofocus>×</button></form></div>
+  <nav aria-label="Portfolio sections">
+    <a href="/#publications"><span>Publications</span><small>NoteBar preprint and full abstract</small></a>
+    <a href="/#work"><span>Projects</span><small>Research, engineering, and data science</small></a>
+    <a href="/leadership/"><span>My Story</span><small>Community, leadership, and perseverance</small></a>
+  </nav>
+</dialog>
+</body>
+</html>

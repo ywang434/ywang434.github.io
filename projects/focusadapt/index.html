@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="What should an attention tool hide when the same object helps one person and distracts another?">
+<title>FocusAdapt · Yu-Tang Wang</title>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/editorial.css">
+<link rel="stylesheet" href="/assets/portfolio.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="research-page supplemental-page theme-focus">
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+  <aside class="rail" aria-label="Portfolio context"><span>Project</span><span class="rail-rule"></span><span>Yu-Tang Wang</span></aside>
+  <div class="sheet-content">
+    <header class="topbar">
+      <a class="wordmark" href="/">Yu-Tang Wang</a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="/#publications">Publications</a><a href="/#work">Projects</a><a href="/leadership/">My Story</a></nav>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">Portfolio index <span class="menu-icon" aria-hidden="true"></span></button>
+    </header>
+    <main id="main" class="case-main">
+      <section class="project-cover">
+        <div><a class="inline-link" href="/#work">All projects</a><p class="eyebrow">Extended reality · Attention research</p><h1>FocusAdapt</h1><p class="project-deck">What should an attention tool hide when the same object helps one person and distracts another?</p><p class="project-description">FocusAdapt is a diminished-reality research project that explores how selectively obscuring distracting objects can support attention while preserving useful context.</p><div class="project-actions"><a class="paper-button primary" href="#evidence">Explore the scene comparison</a><a class="paper-button" href="https://arxiv.org/abs/2608.30108" target="_blank" rel="noopener">Read the FocusAdapt preprint</a></div></div>
+        <figure class="evidence-print"><img src="/assets/focusadapt.webp" alt="Original and partially obscured views of the same room"><figcaption>Passthrough and diminished reality</figcaption></figure>
+      </section>
+      <section class="project-story" id="contribution">
+        <h2>My <em>contribution</em></h2>
+        <div>
+          <p>I analyzed pilot interviews and found that participants wanted different levels of masking for the same object. Some preferred to hide it completely, while others wanted enough of it visible to keep using it.</p>
+          <p>I flagged a potential practice effect in the formative study. Participants always completed the personalized masking condition second, so better performance in that condition could reflect greater familiarity with the task. I’m helping redesign the follow-up study to distinguish the effects of personalized masking from practice effects.</p>
+        </div>
+      </section>
+      <section class="project-evidence" id="evidence">
+        <h2>Scene comparison</h2>
+        <div class="case-switch" data-switch><div class="case-controls" role="group" aria-label="Diminished reality views"><button type="button" data-view="0" aria-controls="view-0" aria-pressed="true">Passthrough</button><button type="button" data-view="1" aria-controls="view-1" aria-pressed="false">Diminished reality</button></div><div data-view-panel="0" id="view-0"><figure class="evidence-print"><img src="/assets/focusadapt-before.webp" alt="Original view of the experimental room"><figcaption>Original view</figcaption></figure></div><div data-view-panel="1" id="view-1" hidden><figure class="evidence-print"><img src="/assets/focusadapt-after.webp" alt="Same experimental room with a region partially obscured"><figcaption>Partially obscured view</figcaption></figure></div></div>
+      </section>
+      <section class="project-outcome" id="outcome">
+        <div class="outcome-sheet">
+          <h2>Follow-up study design</h2>
+          <p>We’re considering counterbalancing the condition order. In that design, some participants would complete the personalized masking condition first and others would complete it second.</p>
+        </div>
+      </section>
+      <div class="project-pager"><a class="inline-link" href="/#work">All projects</a><a class="inline-link" href="/projects/ai-fact-checking/">Next project · AI Article Fact-Checking</a></div>
+    </main>
+    <footer class="footer"><a href="/">Yu-Tang Wang</a><a href="/#work">All projects</a></footer>
+  </div>
+</div>
+<dialog class="menu" id="site-menu" aria-labelledby="menu-title">
+  <div class="menu-heading"><h2 id="menu-title">Portfolio index</h2><form method="dialog"><button aria-label="Close menu" autofocus>×</button></form></div>
+  <nav aria-label="Portfolio sections">
+    <a href="/#publications"><span>Publications</span><small>NoteBar preprint and full abstract</small></a>
+    <a href="/#work"><span>Projects</span><small>Research, engineering, and data science</small></a>
+    <a href="/leadership/"><span>My Story</span><small>Community, leadership, and perseverance</small></a>
+  </nav>
+</dialog>
+</body>
+</html>

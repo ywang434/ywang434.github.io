@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How can a claim-by-claim report show readers which statements need verification and what evidence supports them?">
+<title>AI Article Fact-Checking · Yu-Tang Wang</title>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/editorial.css">
+<link rel="stylesheet" href="/assets/portfolio.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="research-page supplemental-page theme-fact">
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+  <aside class="rail" aria-label="Portfolio context"><span>Project</span><span class="rail-rule"></span><span>Yu-Tang Wang</span></aside>
+  <div class="sheet-content">
+    <header class="topbar">
+      <a class="wordmark" href="/">Yu-Tang Wang</a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="/#publications">Publications</a><a href="/#work">Projects</a><a href="/leadership/">My Story</a></nav>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">Portfolio index <span class="menu-icon" aria-hidden="true"></span></button>
+    </header>
+    <main id="main" class="case-main">
+      <section class="project-cover">
+        <div><a class="inline-link" href="/#work">All projects</a><p class="eyebrow">Applied AI · Hackathon</p><h1>AI Article Fact-Checking</h1><p class="project-deck">How can a claim-by-claim report show readers which statements need verification and what evidence supports them?</p><p class="project-description">Our team built a Python prototype that takes an article, extracts its claims, finds relevant sources, and presents a claim-by-claim report for review.</p><div class="project-actions"><a class="paper-button primary" href="#demo">Watch the demo</a><a class="paper-button" href="https://github.com/ywang434/tapia-fact-checker" target="_blank" rel="noopener">View design files on GitHub</a></div></div>
+        <figure class="evidence-print"><img src="/assets/factcheck-article-input.webp" width="684" height="353" alt="Article submission interface from the team prototype"><figcaption>Team prototype interface</figcaption></figure>
+      </section>
+      <section class="project-story" id="contribution">
+        <h2>My <em>contribution</em></h2>
+        <div><p>I compared the system’s output with human-annotated examples, identified claims the system had missed, and logged classification and retrieval errors. I used those findings to revise prompts and the pipeline.</p>
+ <p>Our multi-agent pipeline distinguishes statements supported by the article, claims that need independent evidence, and opinions. For claims that need checking, it retrieves outside sources and evaluates the relevance and reliability of the evidence.</p>
+          <p>The original pipeline plan outlines the proposed stages from claim extraction to evidence comparison, annotation, and review. It also shows the planned repository layout.</p>
+          <p><a class="inline-link" href="https://github.com/ywang434/tapia-fact-checker/blob/main/structure.md" target="_blank" rel="noopener">Read the original pipeline plan on GitHub</a></p>
+        </div>
+      </section>
+      <section class="project-evidence" id="evidence">
+        <h2>Claim classification</h2>
+        <p class="evidence-intro">Select an illustrative claim type to see how the pipeline would route it.</p><div class="case-switch" data-switch><div class="case-controls" role="group" aria-label="Claim types"><button type="button" data-view="0" aria-controls="view-0" aria-pressed="true">Supported in article</button><button type="button" data-view="1" aria-controls="view-1" aria-pressed="false">Needs verification</button><button type="button" data-view="2" aria-controls="view-2" aria-pressed="false">Opinion</button></div><div data-view-panel="0" id="view-0"><blockquote>The study enrolled 120 participants, according to its methods section.</blockquote><p>Point the reader to the supporting passage in the article.</p></div><div data-view-panel="1" id="view-1" hidden><blockquote>The tool reduces review time by 40%.</blockquote><p>Look for external evidence, then assess source reliability and relevance.</p></div><div data-view-panel="2" id="view-2" hidden><blockquote>This is the most exciting use of AI.</blockquote><p>Label it as an opinion so readers can distinguish it from a verifiable claim.</p></div></div>
+      </section>
+      <section id="demo" class="project-media" aria-labelledby="demo-title">
+        <h2 id="demo-title">Prototype <em>walkthrough</em></h2>
+        <figure class="video-demo">
+          <video controls playsinline preload="metadata" width="1920" height="1080" poster="/assets/factcheck-claim-scoring.webp" aria-label="Claim Checker prototype walkthrough" aria-describedby="demo-caption">
+            <source src="/assets/factcheck-demo.mp4" type="video/mp4">
+            <a href="/assets/factcheck-demo.mp4">Download the prototype walkthrough</a>
+          </video>
+          <figcaption id="demo-caption">Screen recording showing claim highlights, retrieved sources, and the per-claim review panel.</figcaption>
+        </figure>
+        <div class="project-media-stills">
+          <figure class="evidence-print">
+            <a href="/assets/factcheck-article-input.webp"><img src="/assets/factcheck-article-input.webp" width="684" height="353" alt="Claim Checker article input screen with URL and file upload options" loading="lazy"></a>
+            <figcaption>Select an article by URL or upload a file.</figcaption>
+          </figure>
+          <figure class="evidence-print">
+            <a href="/assets/factcheck-claim-classification.webp"><img src="/assets/factcheck-claim-classification.webp" width="686" height="268" alt="The classification step highlights article claims and lists their assigned categories." loading="lazy"></a>
+            <figcaption>Classify the extracted claims before searching for evidence.</figcaption>
+          </figure>
+          <figure class="evidence-print">
+            <a href="/assets/factcheck-source-search.webp"><img src="/assets/factcheck-source-search.webp" width="1054" height="465" alt="The source search panel shows relevance scores and whether each result supports the claim." loading="lazy"></a>
+            <figcaption>Find sources and score each result for relevance and stance.</figcaption>
+          </figure>
+          <figure class="evidence-print">
+            <a href="/assets/factcheck-claim-verdicts.webp"><img src="/assets/factcheck-claim-verdicts.webp" width="1040" height="527" alt="The verdict panel lists judgments, confidence, and supporting sources for each claim." loading="lazy"></a>
+            <figcaption>Review the final verdict, confidence level, and cited sources for each claim.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="project-outcome" id="outcome">
+        <div class="outcome-sheet"><h2>Prototype outcome</h2><p>We tested the prototype on two AI research articles. The reports included references and confidence levels and flagged claims with insufficient evidence for further review.</p></div>
+      </section>
+      <div class="project-pager"><a class="inline-link" href="/#work">All projects</a><a class="inline-link" href="/projects/sinopac-automation/">Next project · SinoPac Automation</a></div>
+    </main>
+    <footer class="footer"><a href="/">Yu-Tang Wang</a><a href="/#work">All projects</a></footer>
+  </div>
+</div>
+<dialog class="menu" id="site-menu" aria-labelledby="menu-title">
+  <div class="menu-heading"><h2 id="menu-title">Portfolio index</h2><form method="dialog"><button aria-label="Close menu" autofocus>×</button></form></div>
+  <nav aria-label="Portfolio sections">
+    <a href="/#publications"><span>Publications</span><small>NoteBar preprint and full abstract</small></a>
+    <a href="/#work"><span>Projects</span><small>Research, engineering, and data science</small></a>
+    <a href="/leadership/"><span>My Story</span><small>Community, leadership, and perseverance</small></a>
+  </nav>
+</dialog>
+</body>
+</html>

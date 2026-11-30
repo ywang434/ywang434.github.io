@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How Yu-Tang Wang contributed to NoteBar, an AI-assisted note-taking system.">
+<title>NoteBar · Yu-Tang Wang</title>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/editorial.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="research-page">
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+  <aside class="rail" aria-label="Portfolio context"><span>Applied AI</span><span class="rail-rule"></span><span>Case study</span></aside>
+  <div class="sheet-content">
+    <header class="topbar">
+      <a class="wordmark" href="/" aria-label="Yu-Tang Wang home">Yu-Tang Wang</a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="/#publications" aria-current="true">Publications</a><a href="/#work">Projects</a><a href="/leadership/">My Story</a></nav>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">Portfolio index <span class="menu-icon" aria-hidden="true"></span></button>
+    </header>
+    <main id="main" class="case-main">
+      <section class="case-hero" aria-labelledby="case-title">
+        <div class="case-cover">
+          <a class="inline-link back" href="/#publications">Selected publications</a>
+          <p class="eyebrow">Applied AI · Research preprint</p>
+          <h1 id="case-title">NoteBar</h1>
+          <p class="case-deck">Can AI make sense of the notes people actually write?</p>
+          <p class="lede">An AI-assisted note-taking system that organizes everyday notes into structured concepts for personal knowledge management.</p>
+          <div class="case-actions">
+            <a class="paper-button primary" href="#router-artifact">View an example of Concept Router output</a>
+            <a class="paper-button" href="/#publications">Read the full abstract</a>
+            <a class="paper-button" href="https://arxiv.org/abs/2509.03610" target="_blank" rel="noopener">Read the preprint</a>
+          </div>
+        </div>
+        <figure class="case-collage">
+          <div class="case-collage-image">
+            <img src="/assets/notebar-persona.webp" width="1179" height="505" alt="Synthetic persona profile used to guide note generation">
+          </div>
+          <figcaption>Persona profile for note generation <span>JSON</span></figcaption>
+        </figure>
+      </section>
+      <nav class="case-nav" aria-label="On this page"><a href="#contribution">My contribution</a><a href="#persona-artifact">Persona design</a><a href="#router-artifact">Concept Router output</a><a href="#outcome">Team results</a></nav>
+      <section class="contribution" id="contribution" aria-labelledby="contribution-title">
+        <div class="contribution-intro">
+          <h2 id="contribution-title">My <em>contribution</em></h2>
+          <p>I helped design the inputs, refine the outputs, and decide how we would judge their quality.</p>
+        </div>
+        <div class="process-papers">
+          <article class="process-paper">
+            <p class="eyebrow">Input</p>
+            <h3>Persona design</h3>
+            <p>I defined the personalities, lifestyles, and writing habits of 16 synthetic personas and helped design scenarios that used those profiles to generate notes.</p>
+          </article>
+          <article class="process-paper">
+            <p class="eyebrow">Output</p>
+            <h3>Concept Router</h3>
+            <p>I refined prompts and the JSON structure after spotting tagging and formatting problems in outputs such as tasks, insights, and ideas.</p>
+          </article>
+          <article class="process-paper">
+            <p class="eyebrow">Evaluation</p>
+            <h3>Quality criteria</h3>
+            <p>I developed scoring criteria to check whether the outputs represented the notes consistently and followed the required format.</p>
+          </article>
+        </div>
+      </section>
+      <section class="examples" id="examples" aria-labelledby="artifacts-title">
+        <h2 id="artifacts-title">From persona design to <em>structured output</em></h2>
+        <p id="artifacts" class="artifact-intro">First, a persona profile guides how synthetic notes are written. The Concept Router then processes a generated note and returns its concepts in JSON.</p>
+        <div class="artifact-folders">
+          <details id="persona-artifact" open>
+            <summary><span class="folder-title">Persona profile</span><span class="folder-caption">How the profile guided note generation</span></summary>
+            <figure><img src="/assets/notebar-persona.webp" width="1179" height="505" alt="A JSON profile showing attributes and writing habits for a synthetic persona" loading="lazy"><figcaption>An original persona profile specifying the writer’s background and habits for synthetic note generation.</figcaption></figure>
+          </details>
+          <details id="router-artifact">
+            <summary><span class="folder-title">Concept Router output</span><span class="folder-caption">How a note was transformed into JSON</span></summary>
+            <figure><img src="/assets/notebar-router.webp" width="790" height="554" alt="An example of a note transformed into structured JSON by the Concept Router" loading="lazy"><figcaption>Original Concept Router output showing the source note and multiple extracted concepts.</figcaption></figure>
+          </details>
+        </div>
+      </section>
+      <section class="dataset" id="outcome" aria-labelledby="dataset-title">
+        <div class="dataset-paper">
+          <h2 id="dataset-title">What the team <em>built</em></h2>
+          <p>The team created a dataset of 8,494 concept annotations spanning 16 MBTI-based personas.</p>
+          <dl class="metrics">
+            <div><dt>Synthetic personas</dt><dd>16</dd></div>
+            <div><dt>Synthetic notes</dt><dd>3,173</dd></div>
+            <div><dt>Annotations passed quality validation</dt><dd>8,349</dd></div>
+          </dl>
+          <a class="inline-link" href="https://arxiv.org/abs/2509.03610" target="_blank" rel="noopener">Read the full study on arXiv</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><a href="/">Yu-Tang Wang</a><a href="/#publications">Back to publications</a></footer>
+  </div>
+</div>
+<dialog class="menu" id="site-menu" aria-labelledby="menu-title">
+  <div class="menu-heading"><h2 id="menu-title">Portfolio index</h2><form method="dialog"><button aria-label="Close menu" autofocus>×</button></form></div>
+  <nav aria-label="Portfolio sections">
+    <a href="/#publications"><span>Publications</span><small>NoteBar preprint and full abstract</small></a>
+    <a href="/#work"><span>Projects</span><small>Research, engineering, and data science</small></a>
+    <a href="/leadership/"><span>My Story</span><small>Community, leadership, and perseverance</small></a>
+  </nav>
+</dialog>
+</body>
+</html>

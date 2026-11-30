@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How could testers repeat digital-payment regression checks across four platforms with less manual work?">
+<title>SinoPac Digital Payment Test Automation · Yu-Tang Wang</title>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/editorial.css">
+<link rel="stylesheet" href="/assets/portfolio.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="research-page supplemental-page theme-sino">
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+  <aside class="rail" aria-label="Portfolio context"><span>Project</span><span class="rail-rule"></span><span>Yu-Tang Wang</span></aside>
+  <div class="sheet-content">
+    <header class="topbar">
+      <a class="wordmark" href="/">Yu-Tang Wang</a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="/#publications">Publications</a><a href="/#work">Projects</a><a href="/leadership/">My Story</a></nav>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">Portfolio index <span class="menu-icon" aria-hidden="true"></span></button>
+    </header>
+    <main id="main" class="case-main">
+      <section class="project-cover">
+        <div><a class="inline-link" href="/#work">All projects</a><p class="eyebrow">Software engineering · Internship</p><h1>SinoPac Digital Payment Test Automation</h1><p class="project-deck">How could testers repeat digital-payment regression checks across four platforms with less manual work?</p><p class="project-description">During my SinoPac Bank internship, I built desktop tools that run digital-payment regression tests, verify the results, and capture screenshots for testers.</p><div class="project-actions"><a class="paper-button primary" href="#evidence">Explore the testing workflow</a><a class="paper-button" href="#demo">Watch the automation demo</a></div></div>
+        <div class="workflow-cover"><p class="eyebrow">Regression workflow</p><p>Select cases<span></span>Run checks<span></span>Capture evidence</p></div>
+      </section>
+      <section class="project-story" id="contribution">
+        <h2>My <em>contribution</em></h2>
+        <div><p>I independently built desktop test tools for four digital-payment platforms. I first validated element selection, browser actions, and result verification in one case, then reused that workflow across the platforms.</p>
+ <p>I put case data in editable JSON configuration and replaced unreliable text-only menu selection with more stable selectors and an explicit check that the action completed. I tested the tools in the bank’s test environment and handed off the source and operating guide.</p></div>
+      </section>
+      <section class="project-evidence" id="evidence">
+        <h2>Testing workflow</h2>
+        <div class="regression-flow">
+          <ol class="regression-steps" aria-label="Regression test steps">
+            <li><h3>Select test cases</h3><p>Choose cases in the desktop tool. Each case uses an editable JSON configuration.</p></li>
+            <li><h3>Run browser actions</h3><p>The tool opens the test environment and follows the configured steps.</p></li>
+            <li><h3>Verify the outcome</h3><p>Check that the action completed and that the observed result matches the expected result.</p></li>
+          </ol>
+          <div class="regression-branches" role="group" aria-label="Verification outcomes">
+            <div><strong>Pass</strong><p>The expected result is observed.</p></div>
+            <div><strong>Fail</strong><p>The expected result is missing or differs.</p></div>
+          </div>
+          <div class="regression-output"><h3>Generate the report</h3><p>Collect pass or fail results and attach screenshots for review, masking sensitive fields where needed.</p></div>
+        </div>
+      </section>
+      <section class="project-media" id="demo" aria-labelledby="sino-demo-title">
+        <h2 id="sino-demo-title">Automation <em>demo</em></h2>
+        <figure class="video-demo">
+          <video controls playsinline preload="metadata" width="1920" height="1080" poster="/assets/sinopac-demo-poster.webp" aria-label="SinoPac payment regression automation demo" aria-describedby="sino-demo-caption">
+            <source src="/assets/sinopac-automation-demo.mp4" type="video/mp4">
+            <a href="/assets/sinopac-automation-demo.mp4">Download the automation demo</a>
+          </video>
+          <figcaption id="sino-demo-caption">The automation runs a bill-payment test from bill lookup through payment confirmation in the test environment. Identifying fields and the internal address are obscured.</figcaption>
+        </figure>
+        <div class="project-media-stills sinopac-stills">
+          <figure class="evidence-print">
+            <a href="/assets/sinopac-test-interface.webp"><img src="/assets/sinopac-test-interface.webp" width="388" height="409" alt="Desktop test tool with a checklist of regression cases and a results log area" loading="lazy"></a>
+            <figcaption>Test interface. Select cases to run and review the results in the same window. Tester ID and log details are obscured.</figcaption>
+          </figure>
+          <figure class="evidence-print">
+            <a href="/assets/sinopac-report-output.webp"><img src="/assets/sinopac-report-output.webp" width="794" height="484" alt="Generated report with a test result summary table and screenshots on the next page" loading="lazy"></a>
+            <figcaption>Report output. A test summary table is paired with screenshots that document the observed results.</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="project-outcome" id="outcome">
+        <div class="outcome-sheet"><h2>Testing impact</h2><dl class="project-metrics"><div><dt>Platforms</dt><dd>4</dd></div><div><dt>Cases automated</dt><dd>~80%</dd></div><div><dt>Time per case</dt><dd>2 min to 30 s</dd></div></dl></div>
+      </section>
+      <div class="project-pager"><a class="inline-link" href="/#work">All projects</a><a class="inline-link" href="/projects/ai-human-eeg/">Next project · AI vs. Human Advice</a></div>
+    </main>
+    <footer class="footer"><a href="/">Yu-Tang Wang</a><a href="/#work">All projects</a></footer>
+  </div>
+</div>
+<dialog class="menu" id="site-menu" aria-labelledby="menu-title">
+  <div class="menu-heading"><h2 id="menu-title">Portfolio index</h2><form method="dialog"><button aria-label="Close menu" autofocus>×</button></form></div>
+  <nav aria-label="Portfolio sections">
+    <a href="/#publications"><span>Publications</span><small>NoteBar preprint and full abstract</small></a>
+    <a href="/#work"><span>Projects</span><small>Research, engineering, and data science</small></a>
+    <a href="/leadership/"><span>My Story</span><small>Community, leadership, and perseverance</small></a>
+  </nav>
+</dialog>
+</body>
+</html>
